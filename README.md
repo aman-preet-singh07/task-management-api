@@ -6,7 +6,7 @@ Task API with status, priority, due dates, filtering and assignment to users.
 1. Install Node.js 20+ and MySQL 8+.
 2. Create a database:
    ```sql
-   CREATE DATABASE 03_task_management_api;
+   CREATE DATABASE task_management_api;
    ```
 3. Import `schema.sql` into that database.
 4. Copy `.env.example` to `.env` and update your MySQL password.
